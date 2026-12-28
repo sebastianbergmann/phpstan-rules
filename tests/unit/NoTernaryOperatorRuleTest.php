@@ -39,6 +39,7 @@ final class NoTernaryOperatorRuleTest extends RuleTestCase
                 [self::MESSAGE, 21],
                 [self::MESSAGE, 22],
                 [self::MESSAGE, 23],
+                [self::MESSAGE, 24],
             ],
         );
     }

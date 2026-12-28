@@ -21,15 +21,18 @@ function ternary(bool $condition, ?string $value, int $count): void
     $g = $condition ? 'was' : 's';
     $h = $condition ? 's' : 'es';
     $i = $condition ? '' : 'were';
+    $j = $condition ? 'has' : 'were';
 
     // Not reported: selects between the singular and the plural form of a word
-    $j = $count !== 1 ? 's' : '';
-    $k = $count === 1 ? '' : 's';
-    $l = $count !== 1 ? 'es' : '';
-    $m = $count === 1 ? '' : 'es';
-    $n = $count !== 1 ? 'were' : 'was';
-    $o = $count === 1 ? 'was' : 'were';
+    $k = $count !== 1 ? 's' : '';
+    $l = $count === 1 ? '' : 's';
+    $m = $count !== 1 ? 'es' : '';
+    $n = $count === 1 ? '' : 'es';
+    $o = $count !== 1 ? 'were' : 'was';
+    $p = $count === 1 ? 'was' : 'were';
+    $q = $count !== 1 ? 'have' : 'has';
+    $r = $count === 1 ? 'has' : 'have';
 
     // Not reported: short form of the ternary operator
-    $p = $value ?: 'default';
+    $s = $value ?: 'default';
 }
