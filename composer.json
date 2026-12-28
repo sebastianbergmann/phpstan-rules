@@ -19,7 +19,7 @@
     },
     "prefer-stable": true,
     "require": {
-        "php": ">=8.4",
+        "php": ">=8.5",
         "phpstan/phpstan": "^2.4"
     },
     "require-dev": {
@@ -27,7 +27,7 @@
     },
     "config": {
         "platform": {
-            "php": "8.4.1"
+            "php": "8.5.14"
         },
         "optimize-autoloader": true,
         "sort-packages": true
