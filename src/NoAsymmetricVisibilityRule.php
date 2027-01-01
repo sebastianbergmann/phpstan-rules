@@ -9,6 +9,7 @@
  */
 namespace SebastianBergmann\PHPStanRules;
 
+use PhpParser\Modifiers;
 use PhpParser\Node;
 use PHPStan\Analyser\Scope;
 use PHPStan\Node\ClassPropertyNode;
@@ -29,7 +30,7 @@ final readonly class NoAsymmetricVisibilityRule implements Rule
 
     public function processNode(Node $node, Scope $scope): array
     {
-        if (!$node->isPublicSet() && !$node->isProtectedSet() && !$node->isPrivateSet()) {
+        if (($node->getFlags() & Modifiers::VISIBILITY_SET_MASK) === 0) {
             return [];
         }
 
