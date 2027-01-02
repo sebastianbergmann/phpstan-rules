@@ -37,9 +37,9 @@
         "sort-packages": true
     },
     "autoload": {
-        "classmap": [
-            "src/"
-        ]
+        "psr-4": {
+            "SebastianBergmann\\PHPStanRules\\": "src/"
+        }
     },
     "extra": {
         "branch-alias": {
